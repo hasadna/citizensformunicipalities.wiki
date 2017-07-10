@@ -18,7 +18,7 @@ Root
 ==Activity panel==
 /activity/:activity_id/Activity_name
 * Zoom map to the geometry
-* Display headline, status, description, list of admins, number of memebers.
+* Display headline, status, description, a list of admins, the number of members.
 * Display images that have been uploaded.
 * Close button removes the panel.
 * Join the activity (requires an account)
