@@ -1,0 +1,49 @@
+==Definitions==
+* Activity - An urban struggle. The main content of this application.
+
+==Global==
+* Navigation:
+** Not logged in: Home page, Login, Add new activity
+** Logged in: Home page, Log out, Add new activity, settings, my activities
+* Allow translation, so the code could be used somewhere else also.
+* Modals are displayed above the map.
+
+==Home page==
+Root
+* Display map with all the "activities" as rendered geometries.
+* Allow pan, zoom with gestures for mobile users.
+* Click on activity and display an activity panel.
+* Display a small panel with information about the project. This panel can be dismissed.
+
+==Activity panel==
+/activity/:activity_id/Activity_name
+* Zoom map to the geometry
+* Display headline, status, description, list of admins, number of memebers.
+* Display images that have been uploaded.
+* Close button removes the panel.
+* Join the activity (requires an account)
+
+==Register model==
+/sign/up/
+* Name, email, password.
+* Validates and creates a session
+
+==Sign in modal==
+/sign/in/
+* email, password
+* Forgot password link
+* Creates a session using cookie
+
+==Sign out modal==
+/sign/out/
+* Removes cookie, deletes session
+
+== Forgot password modal ==
+/sign/forgot/?return=return_url
+* Email form
+* Sends password token
+
+== Reset password modal==
+/sign/reset/?token=XXXX
+* Validates token
+* Enter new password
